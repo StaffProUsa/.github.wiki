@@ -29,5 +29,5 @@ En `Staff Pro USA`, nos comprometemos a proporcionar a nuestros clientes el recu
 
 
 |Descripción|Monto|
-|-|-|-|-|
+|-|-|
 |Costo de servidores, Certificados SSl, Dominio, almacenamiento, mantenimiento.|$.300.00/mes|
