@@ -26,3 +26,8 @@ En `Staff Pro USA`, nos comprometemos a proporcionar a nuestros clientes el recu
 |Para volverla app android y subirla a la play store|$.700.00|⚠️Pendiente||
 |Para volverla app ios y subirla a la app store|$.1000.00|⚠️Pendiente||
 |**COSTO TOTAL**|**$.1700.00**|||
+
+
+|Descripción|Monto|
+|-|-|-|-|
+|Costo de servidores, Certificados SSl, Dominio, almacenamiento, mantenimiento.|$.300.00/mes|
