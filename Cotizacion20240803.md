@@ -11,3 +11,19 @@
 En `Staff Pro USA`, nos comprometemos a proporcionar a nuestros clientes el recurso humano de la más alta calidad para sus eventos. A través de nuestra plataforma, buscamos asegurar que cada evento cuente con el personal más capacitado y adecuado, mejorando la eficiencia y garantizando una experiencia excepcional.
 
 ![Group 76047 (1)](https://github.com/user-attachments/assets/49e4b001-505e-47dc-a7e9-0e288e8f62a6)
+
+
+## Costo del proyecto
+
+- Costo de desarrollo (3 pagos).
+
+|Descripción|Monto|Estado|Fecha Pago|
+|-|-|-|-|
+|Diseño de interfáz (UX)|$.500.00|⚠️ Pendiente||
+|Pago inicial, con este pago se incia el desarrollo del proyexto|$.800.00|⚠️ Pendiente||
+|Segundo pago, este pago se realiza una vez publicada la web, iniciando las primeras pruebas en produccion|$.800.00|⚠️ Pendiente||
+|Ultimo pago, este pago se realiza pasando las 3 semanas de pruebas del sistema y con la conformidad del cliente|$.900.00|⚠️ Pendiente||
+|**COSTO TOTAL**|**$ 2500.00**|||
+|Para volverla app android y subirla a la play store|$.700.00|⚠️ Pendiente||
+|Para volverla app ios y subirla a la app store|$.1000.00|⚠️ Pendiente||
+|**COSTO TOTAL**|**$ 1700.00**|||
