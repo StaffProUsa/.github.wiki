@@ -19,7 +19,6 @@ En `Staff Pro USA`, nos comprometemos a proporcionar a nuestros clientes el recu
 
 |Descripción|Monto|Estado|Fecha Pago|
 |-|-|-|-|
-|Diseño de interfáz (UX)|$.500.00|⚠️Pendiente||
 |Pago inicial, con este pago se incia el desarrollo del proyexto|$.800.00|⚠️Pendiente||
 |Segundo pago, este pago se realiza una vez publicada la web, iniciando las primeras pruebas en produccion|$.800.00|⚠️Pendiente||
 |Ultimo pago, este pago se realiza pasando las 3 semanas de pruebas del sistema y con la conformidad del cliente|$.900.00|⚠️Pendiente||
