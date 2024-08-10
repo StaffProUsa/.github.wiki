@@ -17,15 +17,15 @@ En `Staff Pro USA`, nos comprometemos a proporcionar a nuestros clientes el recu
 
 - Costo de desarrollo (3 pagos).
 
-|Descripción|Monto|Estado|Fecha Pago|
-|-|-|-|-|
-|Pago inicial, con este pago se incia el desarrollo del proyecto.|$.800.00|⚠️Pendiente||
-|Segundo pago, este pago se realiza una vez publicada la web, iniciando las primeras pruebas en produccion.|$.800.00|⚠️Pendiente||
-|Ultimo pago, este pago se realiza pasando las 3 semanas de pruebas del sistema y con la conformidad del cliente.|$.600.00|⚠️Pendiente||
-|**COSTO TOTAL**|**$.2200.00**|||
-|Para volverla app android y subirla a la play store|$.700.00|⚠️Pendiente||
-|Para volverla app ios y subirla a la app store|$.1000.00|⚠️Pendiente||
-|**COSTO TOTAL**|**$.1700.00**|||
+|Descripción|Monto|Estado|Fecha Pago|comprobante|
+|-|-|-|-|-|
+|Pago inicial, con este pago se incia el desarrollo del proyecto.|$.800.00|✅|08/08/2024|111587|
+|Segundo pago, este pago se realiza una vez publicada la web, iniciando las primeras pruebas en produccion.|$.800.00|⚠️|||
+|Ultimo pago, este pago se realiza pasando las 3 semanas de pruebas del sistema y con la conformidad del cliente.|$.600.00|⚠️|||
+|**COSTO TOTAL**|**$.2200.00**||||
+|Para volverla app android y subirla a la play store|$.700.00|⚠️|||
+|Para volverla app ios y subirla a la app store|$.1000.00|⚠️|||
+|**COSTO TOTAL**|**$.1700.00**||||
 
 
 |Descripción|Monto|
