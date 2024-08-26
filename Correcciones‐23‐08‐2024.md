@@ -1,1 +1,20 @@
 # Correcciones 23-08-2024
+
+1- Que se pueda ver mapa de calor con las ubicaciones donde trabajo un staff. (El evento no deberia cambiar de nombre. Una vez finaliza El evento desaparece y SE crea otro. De esta maneta Podemos ver El historial de eventos. Y todos Los rerportes que guste. Gracias que a que todos Los eventos quedaran guardados)
+
+2- Un evento puede tener sub eventos.
+
+3- En vez del qr de asistencia que sea un token.
+
+4- que SE pueda invitar anusuarios para aer staff y El usuario no puede cancelar. Para cancelar tiene que llamar a la Empresa y la empresa pone en El perfik del empleado un seguimientos del porque  no puedo aisistr.
+En El perfik del empleado saldra por compania sus faltas.
+
+5- los tipo_staff son por compania.
+
+6- Cambio, ahora los staff seran unicos por compania.
+
+7- Al loguearse puede ver solo los eventos de la Empresa en la que fue invitado
+
+8- que se quite la cantidad de vistas de un evento para los staff. Solo que quede para los duenos de cia.
+
+9- Que el admin de la cia agregue e invite staff.
