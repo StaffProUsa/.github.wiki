@@ -9,7 +9,7 @@
 
 3- En vez del qr de asistencia que sea un token.
 
-4- que SE pueda invitar anusuarios para aer staff y El usuario no puede cancelar. Para cancelar tiene que llamar a la Empresa y la empresa pone en El perfik del empleado un seguimientos del porque  no puedo aisistr.
+4- que SE pueda invitar anusuarios para ser staff y El usuario no puede cancelar. Para cancelar tiene que llamar a la Empresa y la empresa pone en El perfik del empleado un seguimientos del porque  no puedo aisistr.
 En El perfik del empleado saldra por compania sus faltas.
 
 5- los tipo_staff son por compania.
