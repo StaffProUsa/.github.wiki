@@ -4,7 +4,6 @@
 
 1- Que se pueda ver mapa de calor con las ubicaciones donde trabajo un staff. (El evento no deberia cambiar de nombre. Una vez finaliza El evento desaparece y SE crea otro. De esta maneta Podemos ver El historial de eventos. Y todos Los rerportes que guste. Gracias que a que todos Los eventos quedaran guardados)
 
-
 2- Un evento puede tener sub eventos.
 
 3- En vez del qr de asistencia que sea un token.
@@ -15,6 +14,8 @@ En el perfil del empleado saldrá por compañía sus faltas.
 5- los tipo_staff son por compania.
 
 6- Cambio, ahora los staff seran unicos por compania.
+
+- Que el administrador pueda modificar los staff favoritos de un usuario
 
 7- Al loguearse puede ver solo los eventos de la Empresa en la que fue invitado
 
