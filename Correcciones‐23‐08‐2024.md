@@ -11,9 +11,9 @@
 4- que SE pueda invitar anusuarios para ser staff y El usuario no puede cancelar. Para cancelar tiene que llamar a la Empresa y la empresa pone en El perfil del empleado un seguimientos del por qué no puedo asistir.
 En el perfil del empleado saldrá por compañía sus faltas.
 
-5- los tipo_staff son por compania.
+5- los tipo_staff son por compañía.
 
-6- Cambio, ahora los staff seran unicos por compania.
+6- Cambio, ahora los staff serán únicos por compañía.
 
 - Que el administrador pueda modificar los staff favoritos de un usuario
 
