@@ -15,7 +15,7 @@ En el perfil del empleado saldrá por compañía sus faltas.
 
 6- Cambio, ahora los staff serán únicos por compañía.
 
-- Que el administrador pueda modificar los staff favoritos de un usuario
+- Que el administrador pueda modificar los staff_tipo favoritos de un usuario
 
 7- Al loguearse puede ver solo los eventos de la Empresa en la que fue invitado
 
