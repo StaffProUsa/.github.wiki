@@ -1,6 +1,9 @@
 # Correcciones 23-08-2024
 
+* Crear una tabla con ubicaciones para luego añadirla a un evento.
+
 1- Que se pueda ver mapa de calor con las ubicaciones donde trabajo un staff. (El evento no deberia cambiar de nombre. Una vez finaliza El evento desaparece y SE crea otro. De esta maneta Podemos ver El historial de eventos. Y todos Los rerportes que guste. Gracias que a que todos Los eventos quedaran guardados)
+
 
 2- Un evento puede tener sub eventos.
 
