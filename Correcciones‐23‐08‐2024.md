@@ -19,6 +19,6 @@ En el perfil del empleado saldrá por compañía sus faltas.
 
 7- Al loguearse puede ver solo los eventos de la Empresa en la que fue invitado
 
-8- que se quite la cantidad de vistas de un evento para los staff. Solo que quede para los duenos de cia.
+8- que se quite la cantidad de vistas de un evento para los staff. Solo que quede para los dueños de cia.
 
 9- Que el admin de la cia agregue e invite staff.
