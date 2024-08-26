@@ -21,4 +21,4 @@ En el perfil del empleado saldrá por compañía sus faltas.
 
 8- que se quite la cantidad de vistas de un evento para los staff. Solo que quede para los dueños de cia.
 
-9- Que el admin de la cia agregue e invite staff.
+9- Que el admin de la cia agregue e invite staff. (Staff acepta o rechaza invitación)
