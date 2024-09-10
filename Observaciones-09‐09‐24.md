@@ -31,3 +31,5 @@
 - Información adicional de registro: nivel de inglés, si tiene papeles
 - En inicio debería ver sus invitaciones si las tiene y un calendario con datos de sus trabajos asignados
 - Asistencia de un evento GPS o TOKEN
+
+**Que todo sea fácil, sencillo, y los registros del cliente, categorías, evento, staff sea secuencial**
