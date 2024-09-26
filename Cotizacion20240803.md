@@ -20,7 +20,7 @@ En `Staff Pro USA`, nos comprometemos a proporcionar a nuestros clientes el recu
 |Descripción|Monto|Estado|Fecha Pago|comprobante|
 |-|-|-|-|-|
 |Pago inicial, con este pago se incia el desarrollo del proyecto.|$.800.00|✅|08/08/2024|111587|
-|Segundo pago, este pago se realiza una vez publicada la web, iniciando las primeras pruebas en produccion.|$.800.00|⚠️|||
+|Segundo pago, este pago se realiza una vez publicada la web, iniciando las primeras pruebas en produccion.|$.800.00|✅|26/09/2024|853408|
 |Ultimo pago, este pago se realiza pasando las 3 semanas de pruebas del sistema y con la conformidad del cliente.|$.600.00|⚠️|||
 |**COSTO TOTAL**|**$.2200.00**||||
 |Para volverla app android y subirla a la play store|$.700.00|⚠️|||
