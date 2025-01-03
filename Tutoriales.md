@@ -25,8 +25,11 @@ Esta pagina ha sido creada con el objetivo de proporcionar ejemplos prácticos p
 **Paso 1:** Click en el botón **Create account**
 ![1](https://github.com/user-attachments/assets/21f36150-e714-47b6-97a3-87f8404b4794)
 
-**Paso 2:** Completar los datos dl formulario
+**Paso 2:** Completar los datos del formulario
 ![staffprousa servisofts com_registro(iPad Pro)](https://github.com/user-attachments/assets/a3bf4a0c-7047-4887-851f-28be2256e28a)
+
+**Paso 3:** Click en la flecha para proseguir con el registro
+![image](https://github.com/user-attachments/assets/8b635dd5-bf76-4766-9cea-31b812da0cdb)
 
 
 
