@@ -98,6 +98,6 @@ Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usua
 ![6](https://github.com/user-attachments/assets/b5414a52-146e-49b0-ae9f-1e8ae287b74c)
 
 
-## Recibir oferta de trabajo a un evento
+## Crear Staff
 
 **Paso 1:** 
