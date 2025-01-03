@@ -35,8 +35,7 @@ Esta pagina ha sido creada con el objetivo de proporcionar ejemplos prácticos p
 ![3](https://github.com/user-attachments/assets/28f7ecd9-d0bd-4aff-932a-2f81fb89eca6)
 
 **Paso 5:** Seleccionar mis habilidades y click en la flecha para el siguiente paso
-![5](https://github.com/user-attachments/assets/0b7e93ce-d1f3-4547-a38c-d87331bc3bd3)
-
+![4](https://github.com/user-attachments/assets/4ec5d076-5d4e-40f8-b179-81cbcd142d52)
 
 De esa manera ya tienes un perfil completo
 ![5](https://github.com/user-attachments/assets/66cf26e0-7c89-4c1e-979b-1886e4f11a82)
