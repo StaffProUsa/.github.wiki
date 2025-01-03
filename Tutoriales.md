@@ -19,7 +19,7 @@ Esta pagina ha sido creada con el objetivo de proporcionar ejemplos prácticos p
 - Integración con sistemas externos para mejorar la interoperabilidad.
 
 
-## ¿Cómo empezar?
+## ¿Cómo crear una cuenta?
 
 1. **Crear una cuenta**:  
 **Paso 1:** Click en el botón **Create account**
