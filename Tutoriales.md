@@ -77,7 +77,27 @@ Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usua
 ![4](https://github.com/user-attachments/assets/7bfbd22e-8ab6-43b0-b3f4-668e582f388f)
 
 
-## Crear Nuevo Staff
+## Recibir y aceptar oferta de trabajo a un evento
+
+**Paso 1:** En **HOME** se mostrará en la cabecera una alerta de aviso laboral y en el calendario también marcado de color AMARILLO. Si das click en cualquiera de ellas podrás ver el detalle de la propuesta laboral para un evento
+![1](https://github.com/user-attachments/assets/cdb7aa6b-8398-4b42-80a3-13989f17fad2)
+
+**Paso 2:** Vista del detalle de la propuesta laboral para un evento, si deseas aceptar el trabajo elige el botón **ACCEPT**
+![2](https://github.com/user-attachments/assets/69dbc701-4587-41e9-b2a2-c0ce1fbe01c0)
+
+**Paso 3:** El evento en el calendario cambia a color VERDE, significa que aceptaste el trabajo, si das click en el calendario te mostrará el perfil detallado del evento
+![3](https://github.com/user-attachments/assets/a1295f9f-255a-4e20-81d2-a17ead0bc78a)
+
+**Paso 4:** Perfil detallado del evento 
+![4](https://github.com/user-attachments/assets/25925fea-4e8c-41a0-97fa-820dbef82131)
+
+**Paso 5:** Bloque relacionado a la ASISTENCIA cuando estamos por iniciar el horario laboral
+![5](https://github.com/user-attachments/assets/63474034-a79b-48ef-be21-87e9663b8c00)
+
+**Paso 6:** Bloque relacionado a la asignación de jefe y horarios de trabajo
+![6](https://github.com/user-attachments/assets/b5414a52-146e-49b0-ae9f-1e8ae287b74c)
+
+
+## Recibir oferta de trabajo a un evento
 
 **Paso 1:** 
-
