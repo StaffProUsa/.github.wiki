@@ -53,7 +53,7 @@ De esa manera ya tienes un perfil completo
 ![3](https://github.com/user-attachments/assets/31dd283e-1e4f-4ea3-8cbc-3620d4f3cbf8)
 
 
-## ¿Recibir invitación a compañía?
+## ¿Recibir invitación a una compañía?
 
 **Paso 1:** Click en el Link de invitación recepcionado
 ![4](https://github.com/user-attachments/assets/1ac9512e-8c7c-4143-ba28-5bac0985d833)
