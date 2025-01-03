@@ -44,7 +44,7 @@ De esa manera ya tienes un perfil completo
 
 
 
-## ¿Enviar invitacion?
+## ¿Enviar invitación siendo Cliente o Administrador?
 
 1. **Ejemplo**:  
 
