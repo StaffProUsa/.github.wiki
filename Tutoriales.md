@@ -19,7 +19,7 @@ Esta pagina ha sido creada con el objetivo de proporcionar ejemplos prácticos p
 - Integración con sistemas externos para mejorar la interoperabilidad.
 
 
-## ¿Cómo crear una cuenta?
+## Crear una cuenta
 
 1. **Crear una cuenta**:  
 **Paso 1:** Click en el botón **Create account**
@@ -41,7 +41,7 @@ De esa manera ya tienes un perfil completo
 ![5](https://github.com/user-attachments/assets/66cf26e0-7c89-4c1e-979b-1886e4f11a82)
 
 
-## ¿Enviar invitación siendo Cliente o Administrador?
+## Enviar invitación siendo Cliente o Administrador
 
 **Paso 1:** Click en el menú **Company** y seleccionar la compañía que deseo invitar
 ![1](https://github.com/user-attachments/assets/ee756843-5fc6-4455-8cee-f0712b71dccd)
@@ -62,7 +62,7 @@ Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usua
 ![6](https://github.com/user-attachments/assets/6e3244a7-6da9-4585-a561-6a09c4f027ff)
 
 
-## ¿Recibir invitación a una compañía?
+## Recibir invitación a una compañía
 
 **Paso 1:** Click en el Link de invitación recepcionado
 ![4](https://github.com/user-attachments/assets/1ac9512e-8c7c-4143-ba28-5bac0985d833)
@@ -77,7 +77,7 @@ Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usua
 ![4](https://github.com/user-attachments/assets/7bfbd22e-8ab6-43b0-b3f4-668e582f388f)
 
 
-## ¿Crear Nuevo Staff?
+## Crear Nuevo Staff
 
-**Paso 1:** Click en el Link de invitación recepcionado
+**Paso 1:** 
 
