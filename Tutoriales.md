@@ -41,27 +41,6 @@ De esa manera ya tienes un perfil completo
 ![5](https://github.com/user-attachments/assets/66cf26e0-7c89-4c1e-979b-1886e4f11a82)
 
 
-## Enviar invitación siendo Cliente o Administrador
-
-**Paso 1:** Click en el menú **Company** y seleccionar la compañía que deseo invitar
-![1](https://github.com/user-attachments/assets/ee756843-5fc6-4455-8cee-f0712b71dccd)
-
-**Paso 2:** Click en el botón **SHARE**
-![2](https://github.com/user-attachments/assets/a00adf40-25d2-4d2e-9517-4123266f64c3)
-
-**Paso 3:** Se genera el **link de invitación** y elige la forma de compartir el link generado
-![3](https://github.com/user-attachments/assets/31dd283e-1e4f-4ea3-8cbc-3620d4f3cbf8)
-
-**Paso 4:** Para visualizar los usuarios que aceptan tu invitación en el perfil de la compañía elige la opción **USERS**
-![4](https://github.com/user-attachments/assets/16f3bc50-5795-4175-a0bd-11b570a0e7d1)
-
-Por defecto saldrán con estado DESHABILITADO, es decir el usuario staff no podrá recibir ofertas de trabajo a eventos
-![5](https://github.com/user-attachments/assets/3066b76f-c8e9-4510-99c8-556eabdfffbd)
-
-Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usuario staff pueda recibir ofertas de trabajo a eventos
-![6](https://github.com/user-attachments/assets/6e3244a7-6da9-4585-a561-6a09c4f027ff)
-
-
 ## Recibir invitación a una compañía
 
 **Paso 1:** Click en el Link de invitación recepcionado
@@ -101,6 +80,69 @@ Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usua
 ![7](https://github.com/user-attachments/assets/709c5619-6ba1-4bf8-8627-f01661095414)
 
 
-## Crear Staff
+## Marcar Asistencia
 
 **Paso 1:** 
+
+
+## Recuperar cuenta en caso de olvidar contraseña
+
+**Paso 1:** 
+
+
+## Enviar invitación siendo Cliente o Administrador
+
+**Paso 1:** Click en el menú **Company** y seleccionar la compañía que deseo invitar
+![1](https://github.com/user-attachments/assets/ee756843-5fc6-4455-8cee-f0712b71dccd)
+
+**Paso 2:** Click en el botón **SHARE**
+![2](https://github.com/user-attachments/assets/a00adf40-25d2-4d2e-9517-4123266f64c3)
+
+**Paso 3:** Se genera el **link de invitación** y elige la forma de compartir el link generado
+![3](https://github.com/user-attachments/assets/31dd283e-1e4f-4ea3-8cbc-3620d4f3cbf8)
+
+**Paso 4:** Para visualizar los usuarios que aceptan tu invitación en el perfil de la compañía elige la opción **USERS**
+![4](https://github.com/user-attachments/assets/16f3bc50-5795-4175-a0bd-11b570a0e7d1)
+
+Por defecto saldrán con estado DESHABILITADO, es decir el usuario staff no podrá recibir ofertas de trabajo a eventos
+![5](https://github.com/user-attachments/assets/3066b76f-c8e9-4510-99c8-556eabdfffbd)
+
+Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usuario staff pueda recibir ofertas de trabajo a eventos
+![6](https://github.com/user-attachments/assets/6e3244a7-6da9-4585-a561-6a09c4f027ff)
+
+
+## Recuperar cuenta en caso de olvidar contraseña
+
+**Paso 1:** 
+
+
+## Asignar rol de CLIENTE
+
+**Paso 1:** 
+
+
+## Crear Compañía
+
+**Paso 1:** 
+
+
+## Crear Clientes en una compañía
+
+**Paso 1:** 
+
+
+## Crear Eventos para un cliente
+
+**Paso 1:** 
+
+
+## Crear tipos de Staff para un evento
+
+**Paso 1:** 
+
+
+## Construir un Staff para un evento
+
+**Paso 1:** 
+
+
