@@ -46,7 +46,13 @@ De esa manera ya tienes un perfil completo
 
 ## ¿Enviar invitación siendo Cliente o Administrador?
 
-1. **Ejemplo**:  
+**Paso 1:** Click en el menú **Company** y seleccionar la compañía que deseo invitar
+![1](https://github.com/user-attachments/assets/ee756843-5fc6-4455-8cee-f0712b71dccd)
+
+**Paso 2:** Click en el botón **SHARE**
+![2](https://github.com/user-attachments/assets/a00adf40-25d2-4d2e-9517-4123266f64c3)
+
+**Paso 3:** Se genera el **link de invitación** y elige la forma de compartir el link generado
 
 ## ¿Crear Nuevo Staff?
 
