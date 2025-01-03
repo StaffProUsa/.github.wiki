@@ -22,15 +22,15 @@ Esta pagina ha sido creada con el objetivo de proporcionar ejemplos prácticos p
 ## ¿Cómo empezar?
 
 1. **Crear una cuenta**:  
-Click en l botón **Create account**
+Paso 1: Click en el botón **Create account**
 ![1](https://github.com/user-attachments/assets/21f36150-e714-47b6-97a3-87f8404b4794)
 
 
 
 ## ¿Enviar invitacion?
 
-1. **Ejmplo**:  
+1. **Ejemplo**:  
 
 ## ¿Crear Nuevo Staff?
 
-1. **Ejmplo**:  
+1. **Ejemplo**:  
