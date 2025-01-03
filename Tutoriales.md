@@ -97,6 +97,9 @@ Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usua
 **Paso 6:** Bloque relacionado a la asignación de jefe y horarios de trabajo
 ![6](https://github.com/user-attachments/assets/b5414a52-146e-49b0-ae9f-1e8ae287b74c)
 
+**Paso 7:** Otra forma de acceder al detalle del evento es dando click en el menú **ASISTENCIA**, te listará el detalle resumido del trabajo
+![7](https://github.com/user-attachments/assets/709c5619-6ba1-4bf8-8627-f01661095414)
+
 
 ## Crear Staff
 
