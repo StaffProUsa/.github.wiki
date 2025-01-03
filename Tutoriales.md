@@ -22,8 +22,12 @@ Esta pagina ha sido creada con el objetivo de proporcionar ejemplos prácticos p
 ## ¿Cómo empezar?
 
 1. **Crear una cuenta**:  
-Paso 1: Click en el botón **Create account**
+**Paso 1:** Click en el botón **Create account**
 ![1](https://github.com/user-attachments/assets/21f36150-e714-47b6-97a3-87f8404b4794)
+
+**Paso 2:** Completar los datos dl formulario
+![staffprousa servisofts com_registro(iPad Pro)](https://github.com/user-attachments/assets/a3bf4a0c-7047-4887-851f-28be2256e28a)
+
 
 
 
