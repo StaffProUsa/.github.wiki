@@ -58,13 +58,13 @@ De esa manera ya tienes un perfil completo
 **Paso 1:** Click en el Link de invitación recepcionado
 ![4](https://github.com/user-attachments/assets/1ac9512e-8c7c-4143-ba28-5bac0985d833)
 
-**Paso 2:** Se visualizará en mensaje de invitación y para aceptar la invitación elegir el botón **ACCEPT**
+**Paso 2:** Se visualizará el mensaje de invitación y para aceptarla elegir el botón **ACCEPT**
 ![2](https://github.com/user-attachments/assets/d6543f89-f7ca-4ab0-abac-3c6438a589ba)
 
-**Paso 3:** Nuevamente da la opción de editar mis habilidades como Staff
+**Paso 3:** Nuevamente dá la opción de editar mis habilidades como Staff
 ![3](https://github.com/user-attachments/assets/eaca3a37-cc5f-476d-a09f-13a284ef3f74)
 
-**Paso 3:** Si eliges el menu **COMPANIES** podrás ver las empresas de las que el usuario es parte
+**Paso 3:** Si eliges el menú **COMPANIES** podrás ver las empresas de las que el usuario es parte
 ![4](https://github.com/user-attachments/assets/7bfbd22e-8ab6-43b0-b3f4-668e582f388f)
 
 
