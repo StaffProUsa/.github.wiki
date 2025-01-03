@@ -23,6 +23,6 @@ Esta pagina ha sido creada con el objetivo de proporcionar ejemplos prácticos p
 
 1. **Crear una cuenta**:  
 
-[PRUEBA DE PDF.pdf](https://github.com/user-attachments/files/18295941/PRUEBA.DE.PDF.pdf)
+
 
    
