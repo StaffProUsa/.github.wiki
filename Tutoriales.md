@@ -31,6 +31,16 @@ Esta pagina ha sido creada con el objetivo de proporcionar ejemplos prácticos p
 **Paso 3:** Click en la flecha para proseguir con el registro
 ![image](https://github.com/user-attachments/assets/8b635dd5-bf76-4766-9cea-31b812da0cdb)
 
+**Paso 4:** Subir una foto nítida que se enfoque claramente el rostro y click en la flecha para el siguiente paso
+![3](https://github.com/user-attachments/assets/28f7ecd9-d0bd-4aff-932a-2f81fb89eca6)
+
+**Paso 5:** Seleccionar mis habilidades y click en la flecha para el siguiente paso
+![3](https://github.com/user-attachments/assets/1e141b30-541b-497e-84f9-33d60bb55d78)
+
+De esa manera ya tienes un perfil completo
+![5](https://github.com/user-attachments/assets/66cf26e0-7c89-4c1e-979b-1886e4f11a82)
+
+
 
 
 
