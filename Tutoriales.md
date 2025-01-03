@@ -64,7 +64,7 @@ De esa manera ya tienes un perfil completo
 **Paso 3:** Nuevamente dá la opción de editar mis habilidades como Staff
 ![3](https://github.com/user-attachments/assets/eaca3a37-cc5f-476d-a09f-13a284ef3f74)
 
-**Paso 3:** Si eliges el menú **COMPANIES** podrás ver las empresas de las que el usuario es parte
+**Paso 3:** Si eliges el menú **COMPANIES** podrás ver las empresas de las que el usuario es parte. Si eres parte de una empresa automáticamente te llegarán en inicio (CALENDARIO) y en notificaciones trabajos para eventos de dicha empresa
 ![4](https://github.com/user-attachments/assets/7bfbd22e-8ab6-43b0-b3f4-668e582f388f)
 
 
