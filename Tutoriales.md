@@ -126,7 +126,7 @@ Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usua
 **Paso 1:** 
 
 
-## Crear Clientes en una compañía
+## Crear Clientes para una compañía
 
 **Paso 1:** 
 
