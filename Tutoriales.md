@@ -52,6 +52,15 @@ De esa manera ya tienes un perfil completo
 **Paso 3:** Se genera el **link de invitación** y elige la forma de compartir el link generado
 ![3](https://github.com/user-attachments/assets/31dd283e-1e4f-4ea3-8cbc-3620d4f3cbf8)
 
+**Paso 4:** Para visualizar los usuarios que aceptan tu invitación en el perfil de la compañía elige la opción **USERS**
+![4](https://github.com/user-attachments/assets/16f3bc50-5795-4175-a0bd-11b570a0e7d1)
+
+Por defecto saldrán con estado DESHABILITADO, es decir el usuario staff no podrá recibir ofertas de trabajo a eventos
+![5](https://github.com/user-attachments/assets/3066b76f-c8e9-4510-99c8-556eabdfffbd)
+
+Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usuario staff pueda recibir ofertas de trabajo a eventos
+![6](https://github.com/user-attachments/assets/6e3244a7-6da9-4585-a561-6a09c4f027ff)
+
 
 ## ¿Recibir invitación a una compañía?
 
@@ -71,4 +80,4 @@ De esa manera ya tienes un perfil completo
 ## ¿Crear Nuevo Staff?
 
 **Paso 1:** Click en el Link de invitación recepcionado
-![4](https://github.com/user-attachments/assets/1ac9512e-8c7c-4143-ba28-5bac0985d833)
+
