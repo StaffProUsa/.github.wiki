@@ -24,5 +24,10 @@ Esta pagina ha sido creada con el objetivo de proporcionar ejemplos prácticos p
 1. **Crear una cuenta**:  
 
 
+## ¿Enviar invitacion?
 
-   
+1. **Ejmplo**:  
+
+## ¿Crear Nuevo Staff?
+
+1. **Ejmplo**:  
