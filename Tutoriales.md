@@ -41,9 +41,6 @@ De esa manera ya tienes un perfil completo
 ![5](https://github.com/user-attachments/assets/66cf26e0-7c89-4c1e-979b-1886e4f11a82)
 
 
-
-
-
 ## ¿Enviar invitación siendo Cliente o Administrador?
 
 **Paso 1:** Click en el menú **Company** y seleccionar la compañía que deseo invitar
@@ -55,9 +52,23 @@ De esa manera ya tienes un perfil completo
 **Paso 3:** Se genera el **link de invitación** y elige la forma de compartir el link generado
 ![3](https://github.com/user-attachments/assets/31dd283e-1e4f-4ea3-8cbc-3620d4f3cbf8)
 
-Link de invitación enviado
+
+## ¿Recibir invitación de a compañía?
+
+**Paso 1:** Click en el Link de invitación recepcionado
 ![4](https://github.com/user-attachments/assets/1ac9512e-8c7c-4143-ba28-5bac0985d833)
+
+**Paso 2:** Se visualizará en mensaje de invitación y para aceptar la invitación elegir el botón **ACCEPT**
+![2](https://github.com/user-attachments/assets/d6543f89-f7ca-4ab0-abac-3c6438a589ba)
+
+**Paso 3:** Nuevamente da la opción de editar mis habilidades como Staff
+![3](https://github.com/user-attachments/assets/eaca3a37-cc5f-476d-a09f-13a284ef3f74)
+
+**Paso 3:** Si eliges el menu **COMPANIES** podrás ver las empresas de las que el usuario es parte
+![4](https://github.com/user-attachments/assets/7bfbd22e-8ab6-43b0-b3f4-668e582f388f)
+
 
 ## ¿Crear Nuevo Staff?
 
-1. **Ejemplo**:  
+**Paso 1:** Click en el Link de invitación recepcionado
+![4](https://github.com/user-attachments/assets/1ac9512e-8c7c-4143-ba28-5bac0985d833)
