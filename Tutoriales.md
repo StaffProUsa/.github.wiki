@@ -53,6 +53,10 @@ De esa manera ya tienes un perfil completo
 ![2](https://github.com/user-attachments/assets/a00adf40-25d2-4d2e-9517-4123266f64c3)
 
 **Paso 3:** Se genera el **link de invitación** y elige la forma de compartir el link generado
+![3](https://github.com/user-attachments/assets/31dd283e-1e4f-4ea3-8cbc-3620d4f3cbf8)
+
+Link de invitación enviado
+![4](https://github.com/user-attachments/assets/1ac9512e-8c7c-4143-ba28-5bac0985d833)
 
 ## ¿Crear Nuevo Staff?
 
