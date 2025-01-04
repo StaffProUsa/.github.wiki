@@ -118,7 +118,24 @@ Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usua
 
 ## Asignar Roles
 
-**Paso 1:** 
+**Paso 1:** Debes ser Administrador para tener permisos de asignación de roles. En el menú **PROFILE** seleccionar la opción **ADMINISTRATION**
+![1](https://github.com/user-attachments/assets/ab75a3d7-abbf-490a-9a19-f19b041a42a1)
+
+**Paso 2:** Seleccionar la opción **USERS**
+![2](https://github.com/user-attachments/assets/2180e591-ce23-4289-a3c4-3bc5e3cdc102)
+
+**Paso 3:** Se listarán todos los usuarios registrados y podrás buscar el usuario que deseo asignar algún rol
+![3](https://github.com/user-attachments/assets/9b3d4bb2-a1d4-45c8-b25d-efd206d260e3)
+
+**Paso 4:** Seleccionar el usuario al que se le asignará el rol
+![4](https://github.com/user-attachments/assets/ccfb6707-acf5-4718-8afd-00bc55d89a1c)
+
+**Paso 5:** En sector de ROL se listarán los roles disponibles a asignar
+![5](https://github.com/user-attachments/assets/c5e968d4-d7a8-4bb3-9157-d5d2dbaea97b)
+
+**Paso 6:** Marcar la casilla del rol a asignar y automáticamente los cambios se guardarán
+![6](https://github.com/user-attachments/assets/79cbfa1d-ebf9-484e-848d-9df3f27f0e71)
+
 
 
 ## Crear Compañía
