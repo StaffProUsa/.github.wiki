@@ -140,7 +140,29 @@ Dar click en **DISABLED** para cambiar el estado a **ENABLED**, para que el usua
 
 ## Crear Compañía
 
-**Paso 1:** 
+**Paso 1:** Siendo usuario CLIENTE tengo la acción en el menú COMPANIES(COMPAÑIAS) que listará compañías del usuario y para crear nueva compañía click en **CREATE (CREAR)**  
+![1](https://github.com/user-attachments/assets/6f155e71-ab82-4a7f-9bb8-ce863524eb1b)
+
+**Paso 2:** Se lista los datos necesarios para crear un compañía
+![2](https://github.com/user-attachments/assets/9ac0a3f5-1512-4cd9-9dd1-7f27b60934f6)
+
+Las opciones de cargar una imagen como logo de la compañía, datos informativos y click en botón ACCEPT (ACEPTAR) para guardar los cambios
+![3](https://github.com/user-attachments/assets/beffd504-6ce8-40ab-8f2d-920097a04f05)
+
+**Paso 3:** Opciones de habilidades genéricas necesarias para la empresa, click en la flecha para el siguiente paso
+![4](https://github.com/user-attachments/assets/4d16d97c-425e-4f1e-a1f6-63be8a287e9d)
+
+**Paso 4:** Vista del perfil de la Compañía
+![5](https://github.com/user-attachments/assets/607ce65f-0511-4751-b337-51cee96c48c6)
+
+Las opciones disponibles para cada compañía es de:
+* Edit: Editar datos de la compañía
+* Delete: Eliminar una compañía
+* Share: Generar un link de invitación para compartir con tus posibles staffs para ser parte de la compañía
+![6](https://github.com/user-attachments/assets/b1b2a728-d862-4795-bfc0-3637b846a5f5)
+
+
+
 
 
 ## Crear Clientes para una compañía
