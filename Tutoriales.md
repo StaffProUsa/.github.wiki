@@ -192,15 +192,48 @@ Seleccionar el submódulo **CLIENT**
 ![4](https://github.com/user-attachments/assets/06ae839f-c4df-478f-9ec2-230bc2afe228)
 
 
-
 ## Crear Eventos para un cliente
 
-**Paso 1:** 
+**Paso 1:** En la vista del perfil del cliente, en el bloque de **EVENTS (EVENTOS)** click en el botón **[+]** para adicionar un nuevo evento para el cliente
+![1](https://github.com/user-attachments/assets/6e3fdd71-bcc5-4d74-bb99-9614d36cebd8)
+
+**Paso 2:** LLenar con el formulario con los datos necesarios para crear un evento y click en **REGISTER** para guardar cambios
+![2](https://github.com/user-attachments/assets/782bf124-6a8b-462c-9066-135eacfb4945)
+
+**Paso 3:** En el bloque de EVENTS se podrá visualizar los eventos con información sobre las cantidades requeridas para el staff y las asistencia de dicho staff
+![3](https://github.com/user-attachments/assets/3288db9b-b26e-4845-b119-7d501ae50e6d)
+
+**Paso 4:** Si damos click al evento recien creado se podrá visualizar el perfil del evento donde están las opciones de edición y eliminación del evento
+![4](https://github.com/user-attachments/assets/100067a1-88fb-4b1b-bc51-550305a15613)
 
 
 ## Crear tipos de Staff para un evento
 
-**Paso 1:** 
+**Paso 1:** En la vista del perfil del evento, elegimos en el bloque de EVENTS con un click sobre el evento de nuestra elección para visualizar las funciones a configurar
+![1](https://github.com/user-attachments/assets/cb961f3a-ef7b-4a85-90d8-38f7fdb45b16)
+
+**Paso 2:** Se verá la vista de configuración del evento, para crear los tipos de staff o habilidades requeridas hacemos click sobre el botón **[+]** en el bloque de BOOKING
+![2](https://github.com/user-attachments/assets/ce71305b-fb9b-43e1-8caf-ab465f6992aa)
+
+**Paso 3:** Ingresar los datos necesarios para crear un tipo de staff o habilidad que requiere el evento.
+Como primer campo tenemos la selección del tipo staff, click en la caja de registro
+![4](https://github.com/user-attachments/assets/2495d4dc-08d5-47e6-9e17-ad94e6b6b74a)
+
+Nos listará los tipos de staff de la empresa, seleccionar con un click la que el evento requiera
+![5](https://github.com/user-attachments/assets/2650aa22-5135-4ce5-bc57-bfa0e95bd071)
+
+Completar todo e formulario y click en el botón SAVE para guardar los datos
+![3](https://github.com/user-attachments/assets/315a26a5-1227-4cd0-a7f9-fd9904b228f4)
+
+**Paso 4:** Vista de la habilidad creada correctamente
+![6](https://github.com/user-attachments/assets/fa2ae8b6-780c-4239-9e53-51f5dbfd07fa)
+
+Opción de editar un tipo staff 
+![7](https://github.com/user-attachments/assets/8f3ca492-c6cc-4480-a4fe-0292eb52a98c)
+
+Vista de datos a editar, también tenemos la opción de eliminar el tipo staff
+![8](https://github.com/user-attachments/assets/f9608766-6d07-455e-965d-980fe59849f8)
+
 
 
 ## Construir un Staff para un evento
