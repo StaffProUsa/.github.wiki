@@ -156,13 +156,17 @@ Las opciones de cargar una imagen como logo de la compañía, datos informativos
 ![5](https://github.com/user-attachments/assets/607ce65f-0511-4751-b337-51cee96c48c6)
 
 Las opciones disponibles para cada compañía es de:
-* Edit: Editar datos de la compañía
-* Delete: Eliminar una compañía
-* Share: Generar un link de invitación para compartir con tus posibles staffs para ser parte de la compañía
+* **Edit:** Editar datos de la compañía
+* **Delete:** Eliminar una compañía
+* **Share:** Generar un link de invitación para compartir con tus posibles staffs para ser parte de la compañía
 ![6](https://github.com/user-attachments/assets/b1b2a728-d862-4795-bfc0-3637b846a5f5)
 
-
-
+Los submódulos de una compañía son:
+* **Client:** Para crear los clientes de la compañía, y cada cliente tendrá sus propios eventos
+* **Type Staff:** Habilidades que requiere la compañía
+* **Users:** Usuarios que aceptaron la invitación de ser parte de la ccompañía.
+* **Report:** Reporte resumen de eventos, horas trabajadas por staff con filtro de rango de fechas
+![7](https://github.com/user-attachments/assets/d65dc400-a87f-420f-b394-9dd4dad2168f)
 
 
 ## Crear Clientes para una compañía
