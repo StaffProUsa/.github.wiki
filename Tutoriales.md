@@ -171,7 +171,26 @@ Los submódulos de una compañía son:
 
 ## Crear Clientes para una compañía
 
-**Paso 1:** 
+**Paso 1:** Luego de seleccionar el menú COMPANIES (COMPAÑIA) y elegir una compañía se visualizará el perfil de compañía con sus submódulos.
+Seleccionar el submódulo **CLIENT**
+![1](https://github.com/user-attachments/assets/227faf35-05f9-450d-a1be-56981f16ae7f)
+
+**Paso 2:** CLick en botón **CREATE** para crear un nuevo cliente para la compañía elegida
+![2](https://github.com/user-attachments/assets/1a1b290d-ba7f-4090-bbe7-caff4085352f)
+
+**Paso 3:** Ingresar los datos requeridos para crear un cliente y click en botón SAVE para guardar cambios
+![3](https://github.com/user-attachments/assets/fc513eaa-7446-4bf2-ab5a-4d000052dd1e)
+
+**Paso 4:** Vista del perfil del cliente de una compañía y consta de diferentes opciones
+* **Edit:** Editar datos de cliente
+* **Delete:** Eliminar datos de cliente
+
+* **Attendace Report:** Reporte de horas trabajadas del staff
+
+* **Bloque de adición y listado de eventos:**
+
+![4](https://github.com/user-attachments/assets/06ae839f-c4df-478f-9ec2-230bc2afe228)
+
 
 
 ## Crear Eventos para un cliente
