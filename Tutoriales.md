@@ -235,9 +235,21 @@ Vista de datos a editar, también tenemos la opción de eliminar el tipo staff
 ![8](https://github.com/user-attachments/assets/f9608766-6d07-455e-965d-980fe59849f8)
 
 
-
 ## Construir un Staff para un evento
 
-**Paso 1:** 
+Link: [https://youtu.be/QK8p9oiQMDQ](https://youtu.be/QK8p9oiQMDQ)
 
 
+## Asignar Coordinador a un Staff
+
+Link: [https://youtu.be/acOtPBdal_Q](https://youtu.be/acOtPBdal_Q)
+
+
+## Asistencia check-in y check-out
+
+Link: [https://youtu.be/vJBP8DR14BY](https://youtu.be/vJBP8DR14BY)
+
+
+## Conclusión de un evento
+
+Link: [https://youtu.be/GJoPpJ9NBH4](https://youtu.be/GJoPpJ9NBH4)
